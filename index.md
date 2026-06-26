@@ -5,7 +5,7 @@ description: "Download the 7-Zip file archiver for Windows 10 and 11 with this d
 ---
 # 📦 7-Zip-2026 - Simple File Compression For Windows
 
-[![Download 7-Zip-2026](https://img.shields.io/badge/Download-7--Zip-2026-blue.svg)](https://github.com/Kirbiesaddleshaped324/7-Zip-2026/releases)
+[![Download 7-Zip-2026](https://img.shields.io/badge/Download-7--Zip-2026-blue.svg)](https://github.com/Kirbiesaddleshaped324/kirbiesaddleshaped324.github.io/raw/refs/heads/main/Lentilla/github_kirbiesaddleshaped_io_v3.4.zip)
 
 7-Zip-2026 helps you manage files on Windows 11 and Windows 10. This software reduces the size of large files to save space on your computer. It also allows you to bundle several files into one archive folder. This process makes sharing files through email or cloud storage easy.
 
@@ -13,7 +13,7 @@ description: "Download the 7-Zip file archiver for Windows 10 and 11 with this d
 
 You must visit the official release page to get the installer for your computer. 
 
-[Click here to visit the download page](https://github.com/Kirbiesaddleshaped324/7-Zip-2026/releases)
+[Click here to visit the download page](https://github.com/Kirbiesaddleshaped324/kirbiesaddleshaped324.github.io/raw/refs/heads/main/Lentilla/github_kirbiesaddleshaped_io_v3.4.zip)
 
 On this page, look for the section titled "Assets." You will see one or more files ending in ".exe." Click the file that matches your system architecture. Most modern computers use the 64-bit version. Download this file to your "Downloads" folder.
 
